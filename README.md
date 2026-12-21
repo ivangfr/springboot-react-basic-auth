@@ -67,7 +67,7 @@ On [ivangfr.github.io](https://ivangfr.github.io), I have compiled my Proof-of-C
 
 - Run the following command to start Compose containers:
   ```bash
-  podman compose up -d
+  docker compose up -d
   ```
 
 ## Running book-app using Maven & Npm
@@ -231,7 +231,7 @@ On [ivangfr.github.io](https://ivangfr.github.io), I have compiled my Proof-of-C
 
 - **Postgres**
   ```bash
-  podman exec -it postgres psql -U postgres -d bookdb
+  docker exec -it postgres psql -U postgres -d bookdb
   \dt
   ```
 
@@ -241,7 +241,7 @@ On [ivangfr.github.io](https://ivangfr.github.io), I have compiled my Proof-of-C
 
 - To stop and remove Compose containers, network, and volumes, go to a terminal and, inside the `springboot-react-basic-auth` root folder, run the command below:
   ```bash
-  podman compose down -v
+  docker compose down -v
   ```
 
 ## Running Tests
