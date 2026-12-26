@@ -17,7 +17,7 @@ import org.springframework.test.context.junit.jupiter.SpringExtension;
 
 @ExtendWith(SpringExtension.class)
 @Import(BookService.class)
-class BookServiceTest {
+class BookServiceTests {
 
   @MockitoBean BookRepository bookRepository;
 
