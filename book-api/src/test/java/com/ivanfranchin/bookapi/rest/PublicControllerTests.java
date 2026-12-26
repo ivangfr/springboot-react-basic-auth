@@ -18,7 +18,7 @@ import org.springframework.test.web.servlet.MockMvc;
 
 @WebMvcTest(PublicController.class)
 @Import(SecurityConfig.class)
-class PublicControllerTest {
+class PublicControllerTests {
 
   @Autowired MockMvc mockMvc;
 

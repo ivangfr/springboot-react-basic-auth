@@ -32,7 +32,7 @@ import org.springframework.test.web.servlet.MockMvc;
 
 @WebMvcTest(UserController.class)
 @Import(SecurityConfig.class)
-class UserControllerTest {
+class UserControllerTests {
 
   @Autowired MockMvc mockMvc;
 
